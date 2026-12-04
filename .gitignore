@@ -72,3 +72,22 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal Engine generated directories at any depth
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Android packaged builds
+*.apk
+*.obb
+*.pak
+*.ucas
+*.utoc
+
+# Local deployment folders
+vrbuilds/
+
+# macOS generated files
+.DS_Store
